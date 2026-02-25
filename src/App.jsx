@@ -2,21 +2,20 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
-import Header from './Components/Header'
-import Content from './Components/content'
-import Footer from './Components/Footer'
+import Header from './components/Header'
+import Content from './components/Content'
+import Footer from './components/Footer'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
-    <div> 
-            <Header />
-            <Content  />
-            <Footer />  
-    </div>
-    
+      <div className='container'>
+         <Header />
+         <Content />
+         <Footer />
+      </div>
   )
+
 }
 
 export default App
